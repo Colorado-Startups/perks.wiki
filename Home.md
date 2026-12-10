@@ -39,5 +39,5 @@ flowchart LR
 | State | Item | Link |
 | --- | --- | --- |
 | Board `#16` | Startup Credits Project Board | https://github.com/orgs/Colorado-Startups/projects/16 |
-| `Done` | `#24` Perkus MCP + perk categories + freshness monitor | https://github.com/Colorado-Startups/startup-credits/issues/24 |
+| `Done` | `#24` Perkus MCP + perk categories + freshness monitor · `#26` Visual Wiki | https://github.com/Colorado-Startups/startup-credits/issues/24 |
 | `Doing / Next` | `#8`, `#9`, `PR #14`, `#19`, `#27` Board `#16` auto-routing, `PR #28` Dependabot | https://github.com/Colorado-Startups/startup-credits/issues |
