@@ -41,3 +41,10 @@ flowchart LR
 | Board `#16` | Startup Credits Project Board | https://github.com/orgs/Colorado-Startups/projects/16 |
 | `Done` | `#24` Perkus MCP + perk categories + freshness monitor · `#26` Visual Wiki | https://github.com/Colorado-Startups/startup-credits/issues/24 |
 | `Doing / Next` | `#8`, `#9`, `PR #14`, `#19`, `#27` Board `#16` auto-routing, `PR #28` Dependabot | https://github.com/Colorado-Startups/startup-credits/issues |
+
+## 🔄 2026-12-10 Master Plan Sync
+
+| Surface | State | Trackers |
+| --- | --- | --- |
+| Live Hub Integration | Consolidated onto canonical `/perks/` route with `301` redirect from `/guides/startup-credits` and trap-badged Perkus MCP. | [`Project #16`](https://github.com/orgs/Colorado-Startups/projects/16) · [Issues](https://github.com/Colorado-Startups/startup-credits/issues) |
+| Community Integration | Connected with open-source [`Colorado-Startups/communitas`](https://github.com/Colorado-Startups/communitas) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
